@@ -1,4 +1,3 @@
-```markdown
 # Publisher-Subscriber System
 
 A distributed messaging system where clients (publishers) send messages to a central server, which then forwards those messages only to clients that have subscribed to that topic. This decouples senders from receivers — publishers don't need to know who is listening.
@@ -14,15 +13,19 @@ Open 4 terminals:
 
 ```bash
 # Terminal 1 - start the server
+cd publisher_subscriber_system
 python3 server.py
 
 # Terminal 2
+cd publisher_subscriber_system
 python3 client.py alice
 
 # Terminal 3
+cd publisher_subscriber_system
 python3 client.py bob
 
 # Terminal 4
+cd publisher_subscriber_system
 python3 client.py charlie
 ```
 
